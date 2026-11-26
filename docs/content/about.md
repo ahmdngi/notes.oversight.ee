@@ -3,12 +3,12 @@ hide:
   - navigation
 title: Curriculum Vitae
 description: Ahmed Nasr - Cybersecurity Researcher and System Administrator at TalTech. PhD candidate in Maritime Cybersecurity with expertise in HPC, GPFS, Linux systems, and IT infrastructure.
-date: 2026-05-15
+date: 2026-11-26
 ---
 # **Ahmed Nagi Nasr**  
 Cybersecurity Researcher @ **Estonian Maritime Academy - TalTech**  
 System Administrator @ **High Performance Computing Center - TalTech**  
-Email: [ahmed.nasr@oversight.ee](mailto:ahmed.nasr@oversight.ee)  |  LinkedIn: [linkedin.com/in/ahmdngi/](https://www.linkedin.com/in/ahmdngi/)  | Website: [notes.oversight.ee/](https://notes.oversight.ee/)   
+Email: [ahmed.nasr@taltech.ee](mailto:ahmed.nasr@taltech.ee)  |  LinkedIn: [linkedin.com/in/ahmdngi/](https://www.linkedin.com/in/ahmdngi/)  | Website: [notes.oversight.ee/](https://notes.oversight.ee/)   
 
 
 ## **Education** 
@@ -153,4 +153,7 @@ DOI: [10.12716/1001.19.04.11](https://www.researchgate.net/publication/399258521
 - *Shahin, Mahtab;Nagi Nasr, Ahmed; Malhi, Avleen; Bauk, Sanja; Valdez Banda, Osiris; Kujala, Pentti; Soe, Ralf-Martin; Wang, Shan (2026). Hybrid Physics–AI Digital Twin Framework for Shared Mooring Systems in Deepwater Floating Offshore Wind Farms. Journal of Marine Science and Application,  1−25.   
 DOI: [10.1007/s11804-026-00867-w](https://doi.org/10.1007/s11804-026-00867-w)* 
 - *Nasr, A.N.; Oruc, A.; Lugo, R.; Zaitseva-Pärnaste, I.; Kujala, P. A Proactive Defense: An Open-Source Intelligence (OSINT) Framework for Maritime Cybersecurity. IEEE Access, vol. 14, pp. 39852-39872, 2026.    
-DOI [10.1109/access.2026.3673557](https://doi.org/10.1109/access.2026.3673557)*
+DOI [10.1109/access.2026.3673557](https://doi.org/10.1109/access.2026.3673557)*  
+- *Nasr, A.N.; Zaitseva-Pärnaste, I.; Kujala, P. ShipCrawler: Agentic Open-Source Intelligence (OSINT) Platform for Maritime Cybersecurity - Implementation and Empirical Validation. IEEE Access, vol. 14, pp. 162369-162393, 2026.    
+DOI [10.1109/ACCESS.2026.3744593](https://doi.org/10.1109/ACCESS.2026.3744593)*  
+- *Nasr, A.N.; Heering, D.; Oruç, A.; Vaarandi, R.; Zaitseva-Pärnaste, I.; Kujala, P. Project Haris: Design and Implementation of an Open-Source Maritime Security Operations Center (M-SOC) with Automated Edge Device Provisioning. International Journal of Information Security (Springer), 2026. Under review.*
